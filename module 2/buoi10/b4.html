@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let n = Number(prompt("Nhập số lượng phần tử n:"));
+let a = [];
+
+for (let i = 0; i < n; i++) {
+    a.push(Number(prompt("Nhập phần tử thứ " + (i + 1) + ":")));
+}
+
+let tongLe = 0;
+let demLe = 0;
+
+for (let i = 0; i < a.length; i++) {
+    if (i % 2 === 0 && a[i] % 2 !== 0) {
+        tongLe = tongLe + a[i];
+        demLe = demLe + 1;
+    }
+}
+
+console.log("Mảng:", a);
+if (demLe > 0) {
+    let tbc = tongLe / demLe;
+    console.log("Trung bình cộng các số lẻ ở vị trí chẵn:", tbc);
+} else {
+    console.log("Không có số lẻ nào ở vị trí chẵn.");
+}
+    </script>
+</body>
+</html>

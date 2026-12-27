@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id = "nutAnHien">hãy bấm vào đây để hiện ảnh</button>
+    <br>
+    <img id="anhAnime" src="https://hentaivietsub.com/img/800/2026/10/19/15f50de2e0719217843d365c94e06528bd09feaf066fd91a20e686f36627f008.jpg" alt="" >
+    <script>
+        let btn = document.getElementById("nutAnHien");
+        let img = document.getElementById("anhAnime")
+        btn.addEventListener("click",function(){
+            img.hidden = !img.hidden;
+            if(img.hidden){
+                btn.textContent = " hiện ảnh"
+            }else{
+                btn.textContent = "Ẩn ảnh"
+            }
+        })
+    </script>
+</body>
+</html>

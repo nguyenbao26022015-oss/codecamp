@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOVA Shop — Đồ công nghệ & phụ kiện</title>
+  <link rel="icon" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar">Miễn phí giao tiêu chuẩn cho đơn từ 1.000.000₫. Khách mới nhập mã <b>WELCOME10</b> để giảm 10%.</div>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#/" class="logo" aria-label="NOVA Shop - Trang chủ">
+        <img src="assets/images/logo.svg" alt="">
+        <span>NOVA<em>shop</em></span>
+      </a>
+
+      <nav class="nav" id="mainNav">
+        <a href="#/" data-route="">Trang chủ</a>
+        <a href="#/products" data-route="products">Sản phẩm</a>
+        <a href="#/products?sort=sale" data-route="sale">Khuyến mãi</a>
+      </nav>
+
+      <form class="search" id="searchForm" role="search">
+        <input id="searchInput" type="search" placeholder="Tìm điện thoại, tai nghe, giày..." aria-label="Tìm kiếm sản phẩm">
+        <button aria-label="Tìm kiếm">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+
+      <div class="header-actions">
+        <a href="#/account/wishlist" class="icon-btn" aria-label="Danh sách yêu thích">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+          <span class="badge" id="favBadge" hidden>0</span>
+        </a>
+        <a href="#/cart" class="icon-btn" aria-label="Giỏ hàng">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.3"/><circle cx="17" cy="20.5" r="1.3"/></svg>
+          <span class="badge" id="cartBadge" hidden>0</span>
+        </a>
+        <div id="userArea"></div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#/" class="logo"><img src="assets/images/logo.svg" alt=""><span>NOVA<em>shop</em></span></a>
+        <p class="muted">Đồ công nghệ và phụ kiện chính hãng, đổi trả trong 7 ngày.</p>
+      </div>
+      <div>
+        <h4>Mua sắm</h4>
+        <a href="#/products">Tất cả sản phẩm</a>
+        <a href="#/products?sort=sale">Đang giảm giá</a>
+        <a href="#/products?sort=best">Bán chạy</a>
+      </div>
+      <div>
+        <h4>Tài khoản</h4>
+        <a href="#/account/orders">Đơn hàng của tôi</a>
+        <a href="#/account/addresses">Sổ địa chỉ</a>
+        <a href="#/account/wishlist">Yêu thích</a>
+      </div>
+      <div>
+        <h4>Liên hệ</h4>
+        <p class="muted">Hotline: 1900 6868<br>Email: hotro@novashop.vn<br>8:00 – 22:00 mỗi ngày</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">© 2026 NOVA Shop. Website demo — dữ liệu lưu trên trình duyệt của bạn.</div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

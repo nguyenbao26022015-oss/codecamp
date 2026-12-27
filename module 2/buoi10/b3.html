@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let n = Number(prompt("Nhập số lượng phần tử n:"));
+    let a = [];
+
+    for (let i = 0; i < n; i++) {
+    a.push(Number(prompt("Nhập phần tử thứ " + (i + 1) + ":")));
+    }
+
+    let min = a[0];
+    let viTriMin = 0;
+
+    for (let i = 1; i < a.length; i++) {
+        if (a[i] < min) {
+            min = a[i];
+            viTriMin = i;
+        }
+    }
+
+    console.log("Mảng:", a);
+    console.log("Giá trị nhỏ nhất:", min);
+    console.log("Vị trí nhỏ nhất (index từ 0):", viTriMin);
+    </script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Game Anh Hùng</title>
+</head>
+<body>
+
+<script>
+
+let name = "Đạt";
+let power = 100;
+let lever = 0;
+let hp = 100;
+let money = 500;
+let daNhanThuong = false;
+let choice = 0;
+
+while (choice != 8) {
+
+    choice = Number(prompt(`
+MENU ANH HÙNG:
+1. Xem thông tin
+2. Giảm sức mạnh
+3. Đổi tên
+4. Đánh quái
+5. Hồi máu
+6. Nhiệm vụ
+7. Cửa hàng
+8. Thoát
+`));
+
+    switch (choice) {
+
+        case 1:
+            alert(
+                "Tên: " + name +
+                "\nSức mạnh: " + power +
+                "\nMáu: " + hp +
+                "\nLevel: " + lever +
+                "\nTiền: " + money
+            );
+            break;
+
+        case 2:
+            power = power - 1000;
+            alert("Sức mạnh mới: " + power);
+            break;
+
+        case 3:
+            name = prompt("Nhập tên mới:");
+            alert("Tên mới: " + name);
+            break;
+
+        case 4:
+            hp = hp - 1;
+            lever = lever + 1;
+
+            alert(
+                "Máu hiện tại: " + hp +
+                "\nLevel: " + lever
+            );
+            break;
+
+        case 5:
+            hp = hp + 50;
+
+            if (hp > 100) {
+                hp = 100;
+            }
+
+            alert("Máu hiện tại: " + hp);
+            break;
+
+        case 6:
+            if (daNhanThuong == true) {
+                alert("Bạn đã nhận thưởng rồi!");
+            }
+            else if (lever >= 5) {
+                lever = lever + 3;
+                daNhanThuong = true;
+                alert("Hoàn thành nhiệm vụ! +3 level!");
+            }
+            else {
+                alert("Bạn cần đạt level 5!");
+            }
+            break;
+
+        case 7:
+
+            let shop = Number(prompt(`
+                    CỬA HÀNG ANH HÙNG:
+                    1. Mua máu (50 tiền)
+                    2. Mua level (100 tiền)
+                    3. Nhận tip (20 tiền)
+                    `));
+
+            switch (shop) {
+
+                case 1:
+                    if (money >= 50) {
+                        if (hp < 100) {
+                            money = money - 50;
+                            hp = hp + 50;
+
+                            if (hp > 100) {
+                                hp = 100;
+                            }
+
+                            alert("Mua máu thành công!");
+                        }
+                        else {
+                            alert("Máu của bạn đã đầy!");
+                        }
+                    }
+                    else {
+                        alert("Bạn không đủ tiền!");
+                    }
+                    break;
+
+                case 2:
+                    if (money >= 100) {
+                        money = money - 100;
+                        lever = lever + 1;
+                        alert("Bạn đã mua 1 level!");
+                    }
+                    else {
+                        alert("Bạn không đủ tiền!");
+                    }
+                    break;
+
+                case 3:
+                    money = money + 20;
+                    alert("Bạn nhận được 20 tiền!");
+                    break;
+
+                default:
+                    alert("Không có món hàng này!");
+                    break;
+            }
+            break;
+
+        case 8:
+            alert("Tạm biệt anh hùng!");
+            break;
+
+        default:
+            alert("Hãy nhập đúng số trong menu!");
+            break;
+    }
+}
+
+</script>
+
+</body>
+</html>

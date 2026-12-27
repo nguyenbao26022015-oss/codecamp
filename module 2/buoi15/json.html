@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+     const user = '{ "ten":"hacker", "trinh":5, "bay": false, "vatpham":["bàn phím","chuột","đồng bọn"], "tiền": null, "tọa độ vị trí":{ "x":67, "y":36 } }';
+     const objUser = JSON.parse(user);
+     alert(objUser.vatpham[0]);
+     objUser.name = "bao";
+     const jsonCompact = JSON.stringify(objUser);
+     alert(jsonCompact);
+    </script>
+</body>
+
+</html>

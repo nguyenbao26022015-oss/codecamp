@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <script>
+    let sach = [
+      { ten: "Toán" },
+      { ten: "Văn" },
+      { ten: "Anh" }
+    ];
+    let chon = "";
+    while (chon != "4" && chon != null) {
+      chon = prompt("Mời bạn lựa chọn:\n1. Hiển thị danh sách các tựa sách\n2. Thêm mới sách\n3. Xóa sách\n4. Thoát");
+      switch (chon) {
+        case "1": {
+          let ds = "Danh sách sách:\n";
+          for (let i = 0; i < sach.length; i++) {
+            ds = ds + (i + 1) + ". " + sach[i].ten + "\n";
+          }
+          alert(ds);
+          break;
+        }
+        case "2": {
+          let tenMoi = prompt("Nhập tên sách cần thêm:");
+          if (tenMoi) {
+            sach.push({ ten: tenMoi });
+            alert("Đã thêm!");
+          }
+          break;
+        }
+        case "3": {
+          let tenXoa = prompt("Nhập tên sách cần xóa:");
+          let timThay = false;
+          for (let i = 0; i < sach.length; i++) {
+            if (sach[i].ten == tenXoa) {
+              sach.splice(i, 1);
+              timThay = true;
+              break;        
+            }
+          }
+          if (timThay) {
+            alert("Đã xóa!");
+          } else {
+            alert("Không tìm thấy sách!");
+          }
+          break;                
+        }
+        case "4":
+          alert("Tạm biệt!");
+          break;
+      }
+    }
+  </script>
+</body>
+</html>

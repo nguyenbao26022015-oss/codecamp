@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let name = "Đạt";
+let power = 100;
+let lever = 0;
+let hp = 100
+
+let choice = Number(prompt(`
+MENU ANH HÙNG:
+1. Xem thông tin
+2. giảm sức mạnh
+3. Đổi tên
+4. Đánh quái
+5. Hồi máu
+6.nhiệm vụ
+7.cửa hàng
+`));
+
+switch (choice) {
+    case 1:
+        alert(
+            "Tên nhân vật: " + name +
+            "\nSức mạnh: " + power
+        );
+        break;
+
+    case 2:
+        power = power - 1000;
+        alert("Sức mạnh mới: " + power);
+        break;
+
+    case 3:
+        name = prompt("Nhập tên mới:");
+        alert("Tên mới: " + name);
+        break;
+    case 4:
+        hp -= 1
+        lever += 1
+        alert(
+         "máu hiện tại lại là:"+ hp +
+         "\n lever "+ lever
+        );
+        break;
+    case 5 : 
+        hp += 50
+        alert(
+        "máu hiện tại là:"+ hp
+        );
+        break;
+    case 6:
+        
+    if (lever >= 0 && daNhanThuong == false) {
+        lever = lever + 3
+        daNhanThuong = true
+        alert("Hoàn thành nhiệm vụ! +3 level")
+    }
+    else if (daNhanThuong == true) {
+        alert("Bạn đã nhận thưởng rồi!")
+    }
+    else {
+        alert("Bạn cần đạt level 5!")
+    }
+    break;
+
+
+
+    default:
+        alert("Hãy nhập đúng thông số menu");
+        break
+}
+
+
+    </script>
+</body>
+</html>

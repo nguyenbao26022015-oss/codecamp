@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let c = Math.floor(Math.random() * 15) + 1
+let a = 0
+let xemMk = prompt("Ban co muon xem mat khau khong? (nhap: co / khong)")
+let goiy = prompt("ban co muon goi y ko? (nhap:co/ko)")
+
+switch (xemMk) {
+    case "co":
+        alert(("Mat khau cua add nay la: ") + c)
+        break
+    case "khong":
+        alert("Ok, tu doan nhe!")
+        break
+    default:
+        alert("Nhap khong ro, mac dinh khong hien mat khau nhe!")
+        break
+}
+switch (goiy) {
+    case "co":
+        alert("Mat khau cua add nay lon hon " + Number(c-5))
+        alert("Mat khau cua add nay nho hon " + Number(c+5))
+        break
+    case "khong":
+        alert("Ok, tu doan nhe!")
+        break
+    default:
+        alert("Nhap khong ro, mac dinh khong hien mat khaugoi y nhe nhe!")
+        break
+}
+
+let dem = 0
+let diem = 10
+while (a != c) {
+    a = prompt("hay nhap so tu 1-15:")
+    if (a < c) {
+        alert(" nho qua")
+        dem += 1
+        diem -= 1
+        alert(("diem hien tai la ") + diem)
+    } else if (a > c) {
+        alert("lon qua")
+        dem += 1
+        diem -= 1
+        alert(("diem hien tai la ") + diem)
+    } else {
+        dem += 1
+        alert("ban da thang")
+        alert(("so luot nhap cua ban la") + dem)
+        alert(("so diem cua ban la : ") + diem)
+    }
+    if (diem == 0) {
+        alert("thua")
+        break
+    }
+}
+    </script>
+</body>
+</html>

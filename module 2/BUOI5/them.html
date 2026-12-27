@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+let biMat = Math.floor(Math.random() * 10) + 1
+let luot = 5
+alert(biMat)
+let doan = Number(prompt("Hãy đoán số từ 1 đến 10:"))
+
+if (doan == biMat) {
+    alert("Chúc mừng! Bạn đã chiến thắng!")
+}
+else if (doan > biMat) {
+    alert("Bạn đoán quá cao!")
+    luot = luot - 1
+}
+else {
+    alert("Bạn đoán quá thấp!")
+    luot = luot - 1
+}
+
+if (luot > 0 && doan != biMat) {
+    doan = Number(prompt("Bạn còn 2 lượt! Hãy đoán lại:"))
+
+    if (doan == biMat) {
+        alert("Chúc mừng! Bạn đã chiến thắng!")
+    }
+    else if (doan > biMat) {
+        alert("Bạn đoán quá cao!")
+        luot = luot - 1
+    }
+    else {
+        alert("Bạn đoán quá thấp!")
+        luot = luot - 1
+    }
+}
+
+if (luot > 0 && doan != biMat) {
+    doan = Number(prompt("Bạn còn 1 lượt! Hãy đoán lại:"))
+
+    if (doan == biMat) {
+        alert("Chúc mừng! Bạn đã chiến thắng!")
+    }
+    else if (doan > biMat) {
+        alert("Bạn đoán quá cao!")
+    }
+    else {
+        alert("Bạn đoán quá thấp!")
+    }
+
+    if (doan != biMat) {
+        alert("Bạn đã thua! Số bí mật là: " + biMat)
+    }
+}
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let v = prompt("hãy nhập điểm môn văn: ")
+        let t = prompt("hãy nhập điểm môn toán: ")
+        let a = prompt("hãy nhập điểm môn tiếng anh: ")
+        let d = prompt("hãy nhập điểm môn địa: ")
+        let s = prompt("hãy nhập điểm môn sử: ")
+        let gdcd = prompt("hãy nhập điểm môn GDCD: ")
+        let l = prompt("hãy nhập điểm môn lí: ")
+        let h = prompt("hãy nhập điểm môn hóa: ")
+        let tong = 8
+        let dem = 0
+        let hopLe = true
+        if (a === "") {
+            alert("nhập điểm môn tiếng anh")
+        } else {
+            dem += 1
+        }
+        if (v === "") {
+            alert("nhập điểm môn văn")
+        } else {
+            dem += 1
+        }
+        if (t === "") {
+            alert("nhập điểm môn toán")
+        } else {
+            dem += 1
+        }
+        if (d === "") {
+            alert("nhập điểm môn địa lý")
+        } else {
+            dem += 1
+        }
+        if (s === "") {
+            alert("nhập điểm môn lịch sử")
+        } else {
+            dem += 1
+        }
+        if (gdcd === "") {
+            alert("nhập điểm môn GDCD")
+        } else {
+            dem += 1
+        }
+        if (l === "") {
+            alert("nhập điểm môn lý")
+        } else {
+            dem += 1
+        }
+        if (h === "") {
+            alert("nhập điểm môn hóa")
+        } else {
+            dem += 1
+        }
+        if (dem === tong) {
+            if (Number(v) < 0 || Number(v) > 10 || isNaN(Number(v))) {
+                alert("Điểm môn Văn không hợp lệ!")
+                hopLe = false
+            }
+            if (Number(t) < 0 || Number(t) > 10 || isNaN(Number(t))) {
+                alert("Điểm môn Toán không hợp lệ!")
+                hopLe = false
+            }
+            if (Number(a) < 0 || Number(a) > 10 || isNaN(Number(a))) {
+                alert("Điểm môn Tiếng Anh không hợp lệ!")
+                hopLe = false
+            }
+            if (Number(d) < 0 || Number(d) > 10 || isNaN(Number(d))) {
+                alert("Điểm môn Địa lý không hợp lệ!")
+                hopLe = false
+            }
+            if (Number(s) < 0 || Number(s) > 10 || isNaN(Number(s))) {
+                alert("Điểm môn Lịch sử không hợp lệ!")
+                hopLe = false
+            }
+            if (Number(gdcd) < 0 || Number(gdcd) > 10 || isNaN(Number(gdcd))) {
+                alert("Điểm môn GDCD không hợp lệ!")
+                hopLe = false
+            }
+            if (Number(l) < 0 || Number(l) > 10 || isNaN(Number(l))) {
+                alert("Điểm môn Vật lý không hợp lệ!")
+                hopLe = false
+            }
+            if (Number(h) < 0 || Number(h) > 10 || isNaN(Number(h))) {
+                alert("Điểm môn Hóa học không hợp lệ!")
+                hopLe = false
+            }
+            if (hopLe === true) {
+                let tb = (Number(v) + Number(t) + Number(a) +
+                    Number(d) + Number(s) + Number(gdcd) +
+                    Number(l) + Number(h)) / 8
+                if (tb > 10) {
+                    alert("điểm trung bình không hợp lệ")
+                } else {
+                    alert("Điểm trung bình của bạn là: " + tb)
+
+                    if (tb >= 9) {
+                        alert("học lực của bạn là: xuất sắc")
+                    }
+                    else if (tb >= 8) {
+                        alert("học lực của bạn là: giỏi")
+                    }
+                    else if (tb >= 6.5) {
+                        alert("học lực của bạn là: khá")
+                    }
+                    else if (tb >= 5) {
+                        alert("học lực của bạn là: trung bình")
+                    }
+                    else {
+                        alert("học lực của bạn là: yếu")
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

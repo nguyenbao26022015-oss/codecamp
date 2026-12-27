@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let sobimat = Math.floor(Math.random()*10+1)
+        let nhap = 0 
+        alert("dap an la: "+ sobimat)
+        let dem = 5
+        while(nhap != sobimat && dem != 0){
+            nhap = prompt("hay nhap 1 so tu 1-10")
+            if ( nhap > sobimat){
+                dem -= 1
+                alert("qua cao")
+                alert(" so luot hien tai la : " + dem )
+            }else if(nhap < sobimat){
+                dem -= 1
+                alert("qua nho")
+                alert("so luot hien tai la: " + dem)
+            }else if(dem == 0){
+                alert("ban da thua")
+                break
+            }else if(nhap == sobimat && dem > 0){
+                alert("chuc mung ban da doan dung")
+                alert("so bi mat la: "+sobimat)
+                alert("so luot con lai la: " + dem )
+            }
+
+            
+        }
+    </script>
+</body>
+</html>
